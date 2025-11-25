@@ -87,15 +87,17 @@ public class Main {
         participantes[aleatorio] = aux;
     }
 
+    System.out.println("\n---- RESULTADOS ----");
+    for (int i = 0; i < participantes.length; i++) {
+    int indiceRegalo = (i + 1) % participantes.length;
+    System.out.println(participantes[i] + "-> le regala a ->" + participantes[indiceRegalo]);
+        }
+
+    System.out.println("----------------------");
     }
 
-
-
-
-
-
-
 }
+
 
 
 
