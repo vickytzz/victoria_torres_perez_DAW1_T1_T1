@@ -75,7 +75,26 @@ public class Main {
 
             }
         }
+
+
+    System.out.println("\nMezclando nombres...");
+
+    for (int i = 0; i < participantes.length; i++) {
+        int aleatorio = (int) (Math.random() * participantes.length);
+
+        String aux= participantes[i];
+        participantes[i] = participantes[aleatorio];
+        participantes[aleatorio] = aux;
     }
+
+    }
+
+
+
+
+
+
+
 }
 
 
