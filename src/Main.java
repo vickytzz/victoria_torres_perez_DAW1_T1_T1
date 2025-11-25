@@ -7,7 +7,7 @@ public class Main {
 
         // Bucle del menu pricipal
         do {
-            System.out.println("== \nSORTEO AMIGO INVISIBLE ==");
+            System.out.println("==\nSORTEO AMIGO INVISIBLE ==");
             System.out.println("1. Empezar sorteo");
             System.out.println("2. Salir");
             System.out.print("Elige una opcion");
@@ -30,5 +30,22 @@ public class Main {
     }
 
         public static void iniciarSorteo(Scanner teclado) {
-    System.out.println("Cargando juego...");}
+    int numPersonas = 0;
+
+    // al menos dos personas.
+     do {
+         System.out.print("\n¿Cuantas personas van a participar? (Minimo deberán de ser 2 ): ");
+         try {
+             numPersonas = Integer.parseInt(teclado.nextLine());
+         } catch (NumberFormatException e) {
+             System.out.println("Introduce un numero entero, por favor.");
+             numPersonas = 0;
+         }
+         if (numPersonas < 2 && numPersonas != 0) {
+             System.out.println("Error: Necesitas mínimo 2 personas para jugar.");
+         }
+     } while (numPersonas < 2);
+
+     String[] participantes = new String[numPersonas];
+    }
 }
