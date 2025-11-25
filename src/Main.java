@@ -47,5 +47,52 @@ public class Main {
      } while (numPersonas < 2);
 
      String[] participantes = new String[numPersonas];
+
+    System.out.println("Introduce los nombres:");
+    int guardados = 0;
+
+    while (guardados < numPersonas) {
+        System.out.println("Nombre"+ (guardados+ 1 ) + ":" );
+        String nombre = teclado.nextLine().trim();
+
+        if (nombre.isEmpty()) {
+            System.out.println("No puedes dejar el nombre vacio.");
+            continue;
+        }
+
+            boolean existe = false;
+            for (int i = 0; i< guardados; i++) {
+            if (participantes[i].equalsIgnoreCase(nombre)) {
+                existe = true;
+                break;
+            }
+        }
+        if(existe) {
+            System.out.println("Ese nombre ya esta registrado.");
+        } else {
+            participantes[guardados]=nombre;
+            guardados++;
+
+            }
+        }
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
